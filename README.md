@@ -19,7 +19,7 @@ const aboutMe = {
     id: 1,
     name: "Mahdi Baderloo",
     birth: 2002,
-    level: "Junior Full-Stack Developer 💻",
+    level: "Full-Stack Developer 💻",
     skills: `
         HTML CSS JavaScript
         Tailwind CSS React TypeScript
